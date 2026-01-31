@@ -1,0 +1,258 @@
+/* Template01 - Classic Professional (100% ATS-Friendly) */
+
+.template01-container {
+  font-family: 'Arial', 'Calibri', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 0.5in;
+  background: white;
+  box-sizing: border-box;
+  /* CSS Variables for color palette */
+  --primary-color: #000000;
+  --secondary-color: #333333;
+}
+
+/* Header Section */
+.template01-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #333;
+  padding-bottom: 1rem;
+}
+
+.template01-name {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  color: #000;
+}
+
+.template01-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.template01-contact-item {
+  color: #666;
+}
+
+.template01-title {
+  font-size: 1.2rem;
+  font-weight: normal;
+  margin: 0.5rem 0;
+  color: #444;
+}
+
+.template01-summary {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Section Styling */
+.template01-section {
+  margin-bottom: 1.5rem;
+}
+
+.template01-section-title {
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #000;
+  margin-bottom: 0.75rem;
+  border-bottom: 1.5px solid var(--primary-color);
+  padding-bottom: 0.25rem;
+}
+
+/* Work Experience */
+.template01-experience {
+  margin-bottom: 1.25rem;
+}
+
+.template01-experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.template01-job-title {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0;
+  color: #000;
+}
+
+.template01-date {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: normal;
+}
+
+.template01-company {
+  font-size: 0.95rem;
+  font-style: italic;
+  margin: 0.25rem 0;
+  color: #444;
+}
+
+.template01-description {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0.5rem 0 0 0;
+}
+
+/* Education */
+.template01-education {
+  margin-bottom: 1rem;
+}
+
+.template01-education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.template01-degree {
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin: 0;
+  color: #000;
+}
+
+.template01-graduation {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.template01-institution {
+  font-size: 0.9rem;
+  margin: 0.25rem 0;
+  color: #444;
+}
+
+.template01-field {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0.25rem 0 0 0;
+}
+
+.template01-gpa {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0.25rem 0 0 0;
+}
+
+/* Skills */
+.template01-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.template01-skill {
+  background: #f5f5f5;
+  padding: 0.25rem 0.75rem;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  color: #333;
+  border-left: 2px solid var(--primary-color);
+}
+
+/* Projects */
+.template01-project {
+  margin-bottom: 1.25rem;
+}
+
+.template01-project-name {
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  color: #000;
+}
+
+.template01-project-description {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0 0 0.5rem 0;
+}
+
+.template01-project-tech {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 0.5rem 0;
+}
+
+.template01-project-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.template01-link {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.template01-link:hover {
+  text-decoration: underline;
+}
+
+/* Certifications */
+.template01-certification {
+  margin-bottom: 0.75rem;
+}
+
+.template01-cert-name {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin: 0 0 0.25rem 0;
+  color: #000;
+}
+
+.template01-cert-issuer {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+}
+
+/* Languages */
+.template01-languages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.5rem;
+}
+
+.template01-language {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Interests */
+.template01-interests {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Print Styles */
+@media print {
+  .template01-container {
+    margin: 0;
+    padding: 0.25in;
+    box-shadow: none;
+  }
+}

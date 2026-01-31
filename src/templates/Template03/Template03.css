@@ -1,0 +1,300 @@
+/* Template03 - Clean Professional (100% ATS-Friendly Single Column) */
+
+.template03-container {
+  font-family: 'Arial', 'Calibri', sans-serif;
+  line-height: 1.6;
+  color: #2c3e50;
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 0.5in;
+  background: white;
+  box-sizing: border-box;
+  /* CSS Variables for color palette */
+  --primary-color: #1e40af;
+  --accent-color: #3b82f6;
+}
+
+/* Header Section - ATS-Friendly */
+.template03-header {
+  text-align: left;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 1rem;
+}
+
+.template03-name {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.template03-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.template03-contact-item {
+  color: #555;
+}
+
+.template03-link {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.template03-link:hover {
+  text-decoration: underline;
+}
+
+.template03-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.template03-summary-section {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.template03-summary-title {
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #000;
+  margin: 0 0 0.5rem 0;
+}
+
+.template03-summary {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+  color: #444;
+  text-align: left;
+}
+
+/* Section Styling - ATS-Friendly */
+.template03-section {
+  margin-bottom: 1.5rem;
+  page-break-inside: avoid;
+}
+
+.template03-section-title {
+  font-size: 0.95rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #000;
+  margin-bottom: 0.75rem;
+  border-bottom: 1.5px solid var(--primary-color);
+  padding-bottom: 0.25rem;
+}
+
+/* Work Experience - ATS-Friendly Format */
+.template03-experience {
+  margin-bottom: 1.25rem;
+  page-break-inside: avoid;
+}
+
+.template03-experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.template03-job-title {
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin: 0 0 0.25rem 0;
+  color: #000;
+}
+
+.template03-company {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin: 0;
+  color: #444;
+}
+
+.template03-date {
+  font-size: 0.8rem;
+  color: #666;
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+.template03-description {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0.5rem 0 0 0;
+  color: #555;
+}
+
+/* Education - ATS-Friendly Format */
+.template03-education {
+  margin-bottom: 1rem;
+  page-break-inside: avoid;
+}
+
+.template03-education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.template03-degree {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin: 0 0 0.25rem 0;
+  color: #000;
+}
+
+.template03-institution {
+  font-size: 0.85rem;
+  margin: 0;
+  color: #444;
+}
+
+.template03-year {
+  font-size: 0.8rem;
+  color: #666;
+  white-space: nowrap;
+}
+
+.template03-field {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0.25rem 0 0 0;
+}
+
+.template03-gpa {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0.25rem 0 0 0;
+}
+
+/* Skills - ATS-Friendly Format */
+.template03-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.template03-skill {
+  background: #f5f5f5;
+  padding: 0.25rem 0.75rem;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  color: #333;
+  border-left: 3px solid var(--primary-color);
+}
+
+/* Projects - ATS-Friendly Format */
+.template03-project {
+  margin-bottom: 1.25rem;
+  page-break-inside: avoid;
+}
+
+.template03-project-title {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  color: #000;
+}
+
+.template03-project-description {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0 0 0.5rem 0;
+  color: #555;
+}
+
+.template03-project-tech {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0 0 0.5rem 0;
+}
+
+.template03-project-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Certifications - ATS-Friendly Format */
+.template03-certification {
+  margin-bottom: 0.75rem;
+  page-break-inside: avoid;
+}
+
+.template03-cert-name {
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin: 0 0 0.25rem 0;
+  color: #000;
+}
+
+.template03-cert-issuer {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0;
+}
+
+/* Languages - ATS-Friendly Format */
+.template03-languages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.template03-language {
+  font-size: 0.85rem;
+  margin: 0;
+  color: #555;
+}
+
+/* Interests - ATS-Friendly Format */
+.template03-interests {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0;
+  color: #555;
+}
+
+/* Print Styles - ATS-Friendly */
+@media print {
+  .template03-container {
+    margin: 0;
+    padding: 0.25in;
+    box-shadow: none;
+  }
+
+  .template03-section {
+    page-break-inside: avoid;
+  }
+
+  .template03-experience {
+    page-break-inside: avoid;
+  }
+
+  .template03-link {
+    color: #000;
+    text-decoration: underline;
+  }
+}
